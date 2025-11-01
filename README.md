@@ -1,2 +1,2 @@
 # gitgithub
-this is for training purposes
+this is for training purposes.
